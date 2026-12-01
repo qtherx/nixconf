@@ -54,6 +54,7 @@
     yt-dlp
     qbittorrent
     bruno
+    foliate
 
     inputs.antigravity-nix.packages.${pkgs.stdenv.hostPlatform.system}.google-antigravity-cli
   ];
