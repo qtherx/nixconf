@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+{...}: {
   services.thermald.enable = true;
   services.power-profiles-daemon.enable = false;
   services.tlp = {
@@ -22,6 +22,4 @@
       MEM_SLEEP_ON_BAT = "deep";
     };
   };
-
-  environment.systemPackages = [pkgs.tlp];
 }

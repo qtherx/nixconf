@@ -27,6 +27,7 @@
     protontricks
     brave
     onlyoffice-desktopeditors
+    thunderbird
 
     (anydesk.overrideAttrs (oldAttrs: {
       src = pkgs.fetchurl {
