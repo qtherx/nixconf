@@ -12,6 +12,10 @@
     antigravity-nix = {
       url = "github:jacopone/antigravity-nix";
     };
+
+    nixpkgs-unstable = {
+      url = "github:NixOS/nixpkgs/nixos-unstable";
+    };
   };
 
   outputs = {
