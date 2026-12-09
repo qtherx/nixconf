@@ -55,6 +55,7 @@
     qbittorrent
     bruno
     foliate
+    ngrok
 
     inputs.antigravity-nix.packages.${pkgs.stdenv.hostPlatform.system}.google-antigravity-cli
     (import inputs.nixpkgs-unstable {
