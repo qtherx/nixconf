@@ -5,7 +5,6 @@
     settings = {
       add_newline = false;
       format = "$directory$git_branch$git_status$nodejs$rust$python$character";
-      right_format = "$time";
 
       directory = {
         style = "bold cyan";
@@ -40,12 +39,6 @@
       character = {
         success_symbol = "[λ](bold green) ";
         error_symbol = "[λ](bold red) ";
-      };
-
-      time = {
-        disabled = false;
-        format = "[$time]($style)";
-        style = "bright-black";
       };
     };
   };
