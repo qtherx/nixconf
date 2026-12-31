@@ -1,0 +1,8 @@
+services:
+  ministack:
+    container_name: ministack
+    image: ministackorg/ministack:latest
+    ports:
+      - "127.0.0.1:4566:4566"
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock"

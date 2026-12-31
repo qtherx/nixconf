@@ -43,6 +43,7 @@
       # cat = "bat";
       df = "duf";
       du = "dust";
+      awslocal = "aws --endpoint-url=http://localhost:4566";
     };
   };
 

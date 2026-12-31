@@ -80,6 +80,9 @@
     wget
     git
     unzip
+    zip
+    unrar
+    p7zip
   ];
 
   users.users."samandar" = {

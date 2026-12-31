@@ -22,6 +22,7 @@
   };
 
   home.packages = with pkgs; [
+    awscli2
     obs-studio
     termius
     protontricks
